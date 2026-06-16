@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flowdesk — Product Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Syne:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Nav ── -->
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-logo" href="#">Flow<span>desk</span></a>
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a class="nav-cta" href="#pricing">Get started</a>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-eyebrow">Now in public beta</span>
+      <h1>Work smarter, <em>not harder</em></h1>
+      <p class="hero-sub">Flowdesk brings analytics, teamwork, and security into one focused workspace — so your team spends less time switching tabs and more time doing.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#pricing">Start free trial</a>
+        <a class="btn-ghost" href="#products">See what's included</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">4,200+</div>
+          <div class="stat-label">Teams worldwide</div>
+        </div>
+        <div>
+          <div class="stat-num">99.9%</div>
+          <div class="stat-label">Uptime SLA</div>
+        </div>
+        <div>
+          <div class="stat-num">12 min</div>
+          <div class="stat-label">Avg. onboarding time</div>
+        </div>
+        <div>
+          <div class="stat-num">SOC 2</div>
+          <div class="stat-label">Type II certified</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Product Cards ── -->
+  <section id="products">
+    <div class="container">
+      <p class="eyebrow">Products</p>
+      <h2 class="section-title">Three tools, one workspace</h2>
+      <p class="section-sub">Each product is powerful on its own. Together they eliminate the context-switching tax.</p>
+      <div class="cards-grid">
+
+        <div class="product-card">
+          <div class="card-icon icon-teal">
+            <svg viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="12" width="4" height="8" rx="1" fill="#1D9E75"/>
+              <rect x="9" y="7" width="4" height="13" rx="1" fill="#1D9E75" opacity="0.6"/>
+              <rect x="16" y="2" width="4" height="18" rx="1" fill="#1D9E75" opacity="0.35"/>
+            </svg>
+          </div>
+          <p class="card-name">Analytics Pro</p>
+          <p class="card-desc">Real-time dashboards and custom reports that turn raw data into clear decisions — without a data analyst in the loop.</p>
+          <div class="card-tags">
+            <span class="tag tag-teal">Real-time</span>
+            <span class="tag tag-teal">Custom reports</span>
+            <span class="tag tag-teal">CSV export</span>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="card-icon icon-purple">
+            <svg viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="8" cy="8" r="4" fill="#534AB7" opacity="0.35"/>
+              <circle cx="15" cy="8" r="4" fill="#534AB7" opacity="0.65"/>
+              <path d="M2 20c0-3.3 2.7-6 6-6h6c3.3 0 6 2.7 6 6" stroke="#534AB7" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <p class="card-name">Team Hub</p>
+          <p class="card-desc">Shared workspaces, async updates, and task tracking. Replaces the stack of tools your team has slowly accumulated.</p>
+          <div class="card-tags">
+            <span class="tag tag-purple">Async-first</span>
+            <span class="tag tag-purple">Task tracking</span>
+            <span class="tag tag-purple">Guest access</span>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="card-icon icon-coral">
+            <svg viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11 2L4 5v5c0 4.4 3 8.5 7 9.9 4-1.4 7-5.5 7-9.9V5L11 2z" fill="#D85A30" opacity="0.25" stroke="#D85A30" stroke-width="1.4"/>
+              <path d="M8 11l2 2 4-4" stroke="#D85A30" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <p class="card-name">Vault Security</p>
+          <p class="card-desc">Enterprise-grade encryption, audit logs, and granular access controls built for compliance from day one.</p>
+          <div class="card-tags">
+            <span class="tag tag-coral">SOC 2</span>
+            <span class="tag tag-coral">Audit logs</span>
+            <span class="tag tag-coral">AES-256</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Pricing ── -->
+  <section id="pricing">
+    <div class="container">
+      <p class="eyebrow">Pricing</p>
+      <h2 class="section-title">Simple, transparent pricing</h2>
+      <p class="section-sub">No hidden fees. No annual lock-in. Cancel any time.</p>
+      <div class="pricing-grid">
+
+        <div class="price-card">
+          <p class="plan-name">Starter</p>
+          <p class="plan-price">$0</p>
+          <p class="plan-period">Free forever</p>
+          <hr class="plan-divider" />
+          <ul class="plan-features">
+            <li>Up to 3 users</li>
+            <li>5 GB storage</li>
+            <li>Basic analytics dashboard</li>
+            <li>Community support</li>
+          </ul>
+          <button class="plan-btn">Get started free</button>
+        </div>
+
+        <div class="price-card featured">
+          <span class="popular-badge">Most popular</span>
+          <p class="plan-name">Pro</p>
+          <p class="plan-price">$29</p>
+          <p class="plan-period">per seat / month</p>
+          <hr class="plan-divider" />
+          <ul class="plan-features">
+            <li>Unlimited users</li>
+            <li>100 GB storage</li>
+            <li>Full analytics suite</li>
+            <li>Priority email support</li>
+            <li>Custom integrations via API</li>
+            <li>SSO via Google &amp; Microsoft</li>
+          </ul>
+          <button class="plan-btn primary">Start 14-day free trial</button>
+        </div>
+
+        <div class="price-card">
+          <p class="plan-name">Enterprise</p>
+          <p class="plan-price plan-price--sm">Custom</p>
+          <p class="plan-period">contact us for a quote</p>
+          <hr class="plan-divider" />
+          <ul class="plan-features">
+            <li>Everything in Pro</li>
+            <li>Unlimited storage</li>
+            <li>SAML 2.0 &amp; SCIM</li>
+            <li>Dedicated customer success</li>
+            <li>99.99% uptime SLA</li>
+            <li>Bring-your-own-key encryption</li>
+          </ul>
+          <button class="plan-btn">Contact sales</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Testimonials ── -->
+  <section id="testimonials">
+    <div class="container">
+      <p class="eyebrow">Testimonials</p>
+      <h2 class="section-title">What our customers say</h2>
+      <p class="section-sub">4,200+ teams trust Flowdesk to run their day-to-day.</p>
+      <div class="testimonials-grid">
+
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Switched from three separate tools to Flowdesk and our weekly reporting time dropped by half. The analytics are genuinely powerful.</p>
+          <div class="reviewer">
+            <div class="avatar avatar-purple">SR</div>
+            <div>
+              <p class="reviewer-name">Sarah Rowland</p>
+              <p class="reviewer-role">Head of Ops, Fieldline</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Vault's audit trail made our SOC 2 audit almost painless. Everything was documented and exportable in minutes, not days.</p>
+          <div class="reviewer">
+            <div class="avatar avatar-coral">MK</div>
+            <div>
+              <p class="reviewer-name">Marcus Kim</p>
+              <p class="reviewer-role">CTO, Novalayer</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Team Hub replaced our Slack, Notion, and project tracker. Onboarding new hires is so much simpler — one tool, one login.</p>
+          <div class="reviewer">
+            <div class="avatar avatar-teal">JP</div>
+            <div>
+              <p class="reviewer-name">Jana Petrov</p>
+              <p class="reviewer-role">Engineering Manager, Drift.io</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="stars">★★★★☆</div>
+          <p class="testimonial-text">The Pro plan is incredible value. Custom integrations let us connect our CRM in an afternoon. Support was responsive throughout.</p>
+          <div class="reviewer">
+            <div class="avatar avatar-amber">AL</div>
+            <div>
+              <p class="reviewer-name">Amara Lin</p>
+              <p class="reviewer-role">Product Lead, Sunnyside</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section id="faq">
+    <div class="container">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="section-title">Common questions</h2>
+      <p class="section-sub">Still unsure? <a class="link-teal" href="mailto:hello@flowdesk.io">Email us</a> and we'll reply within one business day.</p>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-toggle" aria-expanded="false">
+            <span class="faq-q">Can I switch plans at any time?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <p class="faq-answer">Yes — upgrades take effect immediately and downgrades apply at the next billing cycle. No penalties, no lock-in, no awkward calls with a sales team.</p>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-toggle" aria-expanded="false">
+            <span class="faq-q">Is there a free trial for the Pro plan?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <p class="faq-answer">Every new account gets a 14-day Pro trial — no credit card required. If you don't upgrade, you're automatically moved to the Starter plan with no interruption.</p>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-toggle" aria-expanded="false">
+            <span class="faq-q">How is my data stored and protected?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <p class="faq-answer">All data is encrypted at rest (AES-256) and in transit (TLS 1.3). Enterprise plans also support dedicated tenancy and bring-your-own-key encryption.</p>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-toggle" aria-expanded="false">
+            <span class="faq-q">Do you support SSO and SAML?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <p class="faq-answer">SSO via Google and Microsoft is available on all Pro accounts. Full SAML 2.0 and SCIM user provisioning are available on Enterprise plans.</p>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-toggle" aria-expanded="false">
+            <span class="faq-q">What integrations are available?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <p class="faq-answer">Native connections for Slack, Salesforce, HubSpot, Jira, and Zapier are included. Pro and Enterprise accounts can also build custom integrations via our REST API.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <p>© 2026 Flowdesk, Inc. &nbsp;·&nbsp; <a href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a> &nbsp;·&nbsp; <a href="mailto:hello@flowdesk.io">Contact</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
